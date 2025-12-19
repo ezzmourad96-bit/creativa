@@ -1,0 +1,94 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background-color: #f4f4f4;
+    direction: rtl;  
+    text-align: right;
+}
+
+ 
+header, section, footer {
+    padding: 60px 5%;  
+    margin-bottom: 20px;
+}
+
+ 
+.main-header {
+    background-color: #007bff;   
+    color: #fff;
+    text-align: center;
+    background-size: cover;
+    background-position: center;
+    height: 400px; 
+    width: auto;   
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.header-content h1 {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+}
+
+     
+.about-us {
+    background-color: #fff;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.content-container {
+    margin-top: 20px;
+}
+
+.about-us h2, .services h3, .contact-us h2 {
+    color: #007bff;
+    margin-bottom: 15px;
+}
+
+      
+.services {
+    background-color: #e9ecef;
+    display: flex;
+    justify-content: space-around;
+    gap: 20px;
+}
+
+.service-item {
+    background-color: #fff;
+    padding: 30px;
+    border-radius: 5px;
+    box-shadow: 0 0 5px rgba(0,0,0,0.05);
+    flex: 1;      
+}
+
+    
+.contact-us {
+    background-color: #fff;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.contact-form-placeholder {
+    background-color: #ffc107;     
+    padding: 50px;
+    text-align: center;
+    margin-top: 20px;
+    border-radius: 5px;
+    color: #333;
+}
+
+    
+footer {
+    background-color: #343a40;   
+    color: #fff;
+    text-align: center;
+    padding: 20px 0;
+}
